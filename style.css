@@ -29,9 +29,10 @@ a.card:hover{box-shadow:0 4px 14px rgba(31,41,51,.12);transform:translateY(-2px)
 .card h3{margin:0 0 6px;font-size:15px;line-height:1.4;display:flex;align-items:center;gap:8px}
 .card p{margin:0 0 4px;color:var(--sub);font-size:13px}
 .card .tech{margin:6px 0 0;color:var(--accent);font-weight:600}
-.fit{white-space:nowrap;font-size:min(13px,calc(100cqw / var(--n)))}
-h3.fit{font-size:min(15px,calc(100cqw / var(--n)))}
-.photos figcaption.fit{font-size:min(11px,calc(100cqw / var(--n)))}
+.fit{white-space:nowrap;font-size:13px}
+h3.fit{font-size:15px}
+.photos figcaption.fit{font-size:11px}
+.card,.photos figure{min-width:0}
 .label{display:inline-block;padding:0 .6em;margin-right:.46em;background:#eef4fb;color:var(--accent);border-radius:999px;font-size:.846em;font-weight:700;white-space:nowrap}
 .summary{margin:0 0 14px}
 .summary p{margin:0 0 2px;font-size:14px;color:var(--sub)}
