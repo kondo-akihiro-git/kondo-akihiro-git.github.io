@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>近藤 明寛 | Webシステムエンジニア</title>
-<meta name="description" content="近藤明寛のポートフォリオ。フロントからバックエンドまで実装できるWebシステムエンジニア。">
-<link rel="stylesheet" href="style.css?v=4">
+<meta name="description" content="近藤明寛のポートフォリオ。プロジェクトマネージャー(PM)を目指すWebシステムエンジニア。">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -13,13 +13,13 @@
   <div class="wrap">
     <p class="eyebrow">Web System Engineer</p>
     <h1>近藤 明寛 <span>Akihiro Kondo</span></h1>
-    <p class="catch">フロントからバックエンドまで実装できる、<strong>Webシステムエンジニア</strong>です。</p>
-    <ul class="chips">
-      <li>Python</li><li>Django</li><li>FastAPI</li><li>TypeScript</li><li>JavaScript</li>
-    </ul>
-    <ol class="flow" aria-label="担当工程">
-      <li>基本設計</li><li>詳細設計</li><li>実装</li><li>単体テスト</li><li>結合テスト</li><li>リリース</li>
-    </ol>
+    <p class="catch">次の目標は、<strong>プロジェクトマネージャー(PM)</strong>。</p>
+    <dl class="skills">
+      <dt>技術</dt>
+      <dd><ul class="chips"><li>Python</li><li>Django</li><li>FastAPI</li><li>TypeScript</li><li>JavaScript</li></ul></dd>
+      <dt>経験</dt>
+      <dd><ol class="flow"><li>基本設計</li><li>詳細設計</li><li>実装</li><li>単体テスト</li><li>結合テスト</li><li>リリース</li></ol></dd>
+    </dl>
   </div>
 </header>
 
@@ -27,21 +27,25 @@
 
   <section>
     <h2>現場</h2>
-    <div class="grid g4">
+    <div class="grid g2">
       <article class="card">
-        <h3>電子顕微鏡データ可視化ツール <span class="label">参画中</span></h3>
+        <h3>電子顕微鏡データ可視化ツール</h3>
+        <p><span class="label now">検証</span><span class="label now">参画中</span>StreamlitからDjangoへの載せ替えを検証</p>
         <p class="tech">Python / Django / SQLite</p>
       </article>
       <article class="card">
-        <h3>サービス監視システム</h3>
+        <h3>サービス災害情報監視システム</h3>
+        <p><span class="label">改修</span>災害情報の検知バッチ、一覧画面、可視化を改修</p>
         <p class="tech">Python / FastAPI / React / MySQL</p>
       </article>
       <article class="card">
         <h3>チケット二次販売アプリ</h3>
+        <p><span class="label">新規開発</span>チケットの一覧・詳細表示、多言語対応を開発</p>
         <p class="tech">Python / Django / PostgreSQL</p>
       </article>
       <article class="card">
-        <h3>チェックイン機開発</h3>
+        <h3>チェックイン機</h3>
+        <p><span class="label">開発</span>ホテルのチェックイン機と、決済端末・精算機の連携を開発</p>
         <p class="tech">C# / .NET</p>
       </article>
     </div>
@@ -50,40 +54,58 @@
   <section>
     <h2>個人開発</h2>
     <div class="repo-top">
-      <div class="big"><b>68</b><span>GitHubリポジトリ</span></div>
+      <a class="big" href="https://github.com/kondo-akihiro-git" target="_blank" rel="noopener"><b>68</b><span>GitHubリポジトリ</span></a>
       <ul class="points">
         <li>PythonのWebアプリを継続的に開発</li>
         <li>AWSを活用</li>
       </ul>
     </div>
     <div class="grid g3">
-      <article class="card repo">
+      <a class="card repo" href="https://github.com/kondo-akihiro-git/practice-Python-PerformanceReviewer" target="_blank" rel="noopener">
         <img src="photos/r_review.jpg" alt="人事評価システムの画面" loading="lazy">
         <h3>人事評価システム</h3>
         <p>自己評価から承認・公開までを行うWebシステム</p>
         <p class="tech">Python / FastAPI / SQLite</p>
-      </article>
-      <article class="card repo">
+      </a>
+      <a class="card repo" href="https://github.com/kondo-akihiro-git/project-Django-getNews" target="_blank" rel="noopener">
         <img src="photos/r_news.jpg" alt="LINEに届いたニュース通知" loading="lazy">
         <h3>ニュース通知システム</h3>
         <p>ニュースをAIで要約し、LINEへ毎日通知するシステム</p>
-        <p class="tech">Python / Django / Gemini API / LINE API / AWS</p>
-      </article>
-      <article class="card repo">
+        <p class="tech">Python / Django / Gemini API / AWS</p>
+      </a>
+      <a class="card repo" href="https://github.com/kondo-akihiro-git/practice-Python-ShareFile" target="_blank" rel="noopener">
         <img src="photos/r_sharefile.jpg" alt="シェアファイルの画面" loading="lazy">
         <h3>シェアファイル</h3>
         <p>PCとiPhoneでファイルを共有するWebアプリ</p>
         <p class="tech">Python / Starlette</p>
-      </article>
+      </a>
+      <a class="card repo" href="https://github.com/kondo-akihiro-git/project-TypeScript-WebHabitat" target="_blank" rel="noopener">
+        <img src="photos/r_habitat.jpg" alt="Web Habitatの動作画面" loading="lazy">
+        <h3>Web Habitat <span class="label now">開発中</span></h3>
+        <p>Webページの上をいもむしが歩くブラウザ拡張</p>
+        <p class="tech">TypeScript / Chrome拡張</p>
+      </a>
+      <a class="card repo" href="https://github.com/kondo-akihiro-git/project-Astro-KanjiWarikan" target="_blank" rel="noopener">
+        <img src="photos/r_warikan.jpg" alt="幹事ワリカンの画面" loading="lazy">
+        <h3>幹事ワリカン <span class="label now">開発中</span></h3>
+        <p>幹事のための割り勘計算Webサービス</p>
+        <p class="tech">Astro / TypeScript</p>
+      </a>
+      <a class="card repo" href="https://github.com/kondo-akihiro-git/project-React-OrganizationManager" target="_blank" rel="noopener">
+        <img src="photos/r_org.jpg" alt="組織図のイメージ" loading="lazy">
+        <h3>組織図アプリ</h3>
+        <p>社員の所属・役職を管理し、組織図で表示するWebアプリ</p>
+        <p class="tech">React / TypeScript / FastAPI</p>
+      </a>
     </div>
   </section>
 
   <section>
     <h2>プライベート</h2>
-    <p class="lead">趣味は<b>テニス</b>と<b>ドライブ</b>。普段の生活は、基本的にテニスが中心です。金曜の夜はテニスコーチもしています。筋トレと食事管理も続けています。</p>
-    <div class="cols">
-      <div class="col">
-        <p class="cap-title">🎾 テニス</p>
+    <div class="grid g2">
+      <div class="card">
+        <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M4.5 5.5c4 2.5 4 10.500 0 13M19.500 5.500c-4 2.500-4 10.500 0 13"/></svg>テニス</h3>
+        <p>金曜の夜は、テニスコーチをしています。</p>
         <div class="photos">
           <figure><img src="photos/t_serve1.jpg" alt="サーブを打つ様子" loading="lazy"><figcaption>サーブ練習</figcaption></figure>
           <figure><img src="photos/p3.jpg" alt="賞状を持つ2人" loading="lazy"><figcaption>大会の賞状</figcaption></figure>
@@ -93,8 +115,9 @@
           <figure><img src="photos/p1.jpg" alt="表彰後の集合写真" loading="lazy"><figcaption>表彰のあとに</figcaption></figure>
         </div>
       </div>
-      <div class="col">
-        <p class="cap-title">🚗 ドライブ</p>
+      <div class="card">
+        <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15.500v-3.500l2-5h14l2 5v3.500zM3 12h18"/><circle cx="7.500" cy="15.500" r="1.800"/><circle cx="16.500" cy="15.500" r="1.800"/></svg>ドライブ</h3>
+        <p>月に1回、新しい県を開拓するのが趣味です。</p>
         <div class="photos">
           <figure><img src="photos/d_shimonada.jpg" alt="海辺の駅のベンチ" loading="lazy"><figcaption>下灘の海辺</figcaption></figure>
           <figure><img src="photos/d_sunset.jpg" alt="夕暮れの海" loading="lazy"><figcaption>夕暮れの海</figcaption></figure>
